@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>三国人物查询</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>三国人物查询</h1>
+        <div class="search-container">
+            <input type="text" id="characterInput" placeholder="请输入三国人物姓名（如：诸葛亮、曹操、关羽）" autocomplete="off">
+            <button id="searchButton">查询</button>
+        </div>
+        <div class="suggestions" id="suggestions"></div>
+        <div id="result" class="result-container">
+            <div class="placeholder">
+                <p>请输入三国人物姓名，点击查询按钮或按回车键获取相关信息</p>
+            </div>
+        </div>
+    </div>
+    <script src="local_data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
